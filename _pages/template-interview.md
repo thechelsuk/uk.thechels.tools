@@ -1,8 +1,9 @@
 ---
 layout: doc
 title: Interview Template
+seo_title: "Software and QA Engineer Interview Template · Toolkit"
 permalink: /interview-template
-description: "A software engineering team leader interview questions template"
+description: "Interview template for software engineering team leads hiring software or QA engineers: seven questions, what to listen for and follow-ups to ask."
 category: templates
 summary: "Template for conducting interviews."
 group: engineering
